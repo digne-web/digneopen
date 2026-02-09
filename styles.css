@@ -1,3 +1,4 @@
-h1 {
-    color: red;
- }
+body {
+    background-color: #f5f5f5; /* couleur claire */
+    color: #333;               /* texte visible */
+}
